@@ -28,6 +28,17 @@ const TAGLINE =
 /** Featured work, rendered as clickable cards. Copy is hand-tuned to fit. */
 const PROJECTS = [
   {
+    // Client work: the repository is private, so the README links the live site.
+    slug: "mytippli",
+    title: "mytippli",
+    category: "Client work",
+    accent: "mint",
+    glyph: "MT",
+    blurb: "Student tips platform where the database enforces the rules.",
+    metrics: "545 pytest · 46 Playwright · 1 query per list page",
+    tech: ["Django", "PostgreSQL", "PL/pgSQL", "Playwright"],
+  },
+  {
     slug: "devlink",
     title: "DevLink",
     category: "Full-Stack",
@@ -73,8 +84,8 @@ const PROJECTS = [
     category: "E-commerce",
     accent: "brand",
     glyph: "PZ",
-    blurb: "A complete clothing storefront with real payments.",
-    metrics: "60+ endpoints · transactional email · JWT auth",
+    blurb: "Clothing storefront where every order is a verified payment.",
+    metrics: "60+ endpoints · SSLCommerz validated · 33 tests",
     tech: ["Django", "DRF", "PostgreSQL", "React"],
   },
 ];

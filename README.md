@@ -55,15 +55,16 @@ I care about the parts of software that only show up under load: the query that 
 ### Selected work
 
 <p align="center">
+  <a href="https://mytippli.ch/"><img src="assets/project-mytippli.svg" alt="mytippli - student tips platform where the database enforces the rules (client work, live)" width="49%" /></a>
   <a href="https://github.com/AbirHasanPiash/DevLink"><img src="assets/project-devlink.svg" alt="DevLink - developer community where breaking the API won't compile" width="49%" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/AbirHasanPiash/gen-marketing-studio"><img src="assets/project-gen-marketing-studio.svg" alt="Generative Marketing Studio - multi-tenant platform that generates and ships campaigns" width="49%" /></a>
-</p>
-<p align="center">
   <a href="https://github.com/AbirHasanPiash/medicare-sync"><img src="assets/project-medicare-sync.svg" alt="MediCare Sync - clinic platform where concurrent bookings can never collide" width="49%" /></a>
-  <a href="https://github.com/AbirHasanPiash/EventPilot"><img src="assets/project-eventpilot.svg" alt="EventPilot - event management from creation through to attendance" width="49%" /></a>
 </p>
 <p align="center">
-  <a href="https://pzafira.vercel.app/"><img src="assets/project-pzafira.svg" alt="Pzafira - a complete clothing storefront with real payments" width="49%" /></a>
+  <a href="https://github.com/AbirHasanPiash/EventPilot"><img src="assets/project-eventpilot.svg" alt="EventPilot - event management from creation through to attendance" width="49%" /></a>
+  <a href="https://github.com/AbirHasanPiash/pzafira-cloth-store"><img src="assets/project-pzafira.svg" alt="Pzafira - clothing storefront where every order is a verified payment" width="49%" /></a>
 </p>
 
 → **[The full catalogue, with architecture and trade-offs, is on my portfolio](https://ahpiashportfolio.vercel.app/projects)**

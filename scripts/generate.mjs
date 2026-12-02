@@ -95,7 +95,6 @@ const LINKS = [
   { file: "link-portfolio.svg", label: "Portfolio", accent: "brand" },
   { file: "link-linkedin.svg", label: "LinkedIn", accent: "violet" },
   { file: "link-leetcode.svg", label: "LeetCode", accent: "#fcd34d" },
-  { file: "link-codeforces.svg", label: "Codeforces", accent: "mint" },
   { file: "link-email.svg", label: "Email", accent: "brand" },
 ];
 

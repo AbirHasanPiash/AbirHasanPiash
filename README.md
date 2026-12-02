@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ahpiashportfolio.vercel.app"><img src="assets/link-portfolio.svg" height="34" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/a-h-piash/"><img src="assets/link-linkedin.svg" height="34" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/a_h_Piash/"><img src="assets/link-leetcode.svg" height="34" alt="LeetCode" /></a>&nbsp;&nbsp;<a href="https://codeforces.com/profile/a_h_Piash"><img src="assets/link-codeforces.svg" height="34" alt="Codeforces" /></a>&nbsp;&nbsp;<a href="mailto:abirhasanpiash@gmail.com"><img src="assets/link-email.svg" height="34" alt="Email" /></a>
+  <a href="https://ahpiashportfolio.vercel.app"><img src="assets/link-portfolio.svg" height="34" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/a-h-piash/"><img src="assets/link-linkedin.svg" height="34" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/a_h_Piash/"><img src="assets/link-leetcode.svg" height="34" alt="LeetCode" /></a>&nbsp;&nbsp;<a href="mailto:abirhasanpiash@gmail.com"><img src="assets/link-email.svg" height="34" alt="Email" /></a>
 </p>
 
 ---
@@ -26,7 +26,7 @@ I care about the parts of software that only show up under load: the query that 
 -->
 - 👨‍🏫 Former Undergraduate Teaching Assistant at BRAC University (Feb – Sep 2026)
 - 🧪 Author of **MatSeg-Conv**, a nested-capacity segmentation network that beats four established baselines while staying the smallest model benchmarked
-- 🧩 **500+** algorithm problems solved across LeetCode, Codeforces and CodeChef
+- 🧩 **500+** algorithm problems solved on online judges, **280+** of them on LeetCode
 - 📫 Reach me at **abirhasanpiash@gmail.com**
 
 ---

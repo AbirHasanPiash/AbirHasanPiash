@@ -28,6 +28,17 @@ const TAGLINE =
 /** Featured work, rendered as clickable cards. Copy is hand-tuned to fit. */
 const PROJECTS = [
   {
+    // Figures checked against the repo and re-runs on 13 Dec 2026 (HEAD ae51ffb).
+    slug: "tiny-gpt-bangla",
+    title: "Tiny GPT Bangla",
+    category: "LLM internals",
+    accent: "brand",
+    glyph: "TG",
+    blurb: "GPT and tokenizer from scratch, and Bangla's token tax.",
+    metrics: "Bangla up to 2.7× tokens · KV cache 4.5× faster · 32 tests",
+    tech: ["PyTorch", "Python", "BPE", "tiktoken", "pytest"],
+  },
+  {
     // Client work: the repository is private, so the README links the live site.
     slug: "mytippli",
     title: "mytippli",
